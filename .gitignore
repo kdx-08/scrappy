@@ -1,0 +1,4 @@
+.venv/
+scrappy_cli.egg-info/
+*/__pycache__/
+.ruff_cache/

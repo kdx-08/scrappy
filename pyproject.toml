@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scrappy-cli"
+version = "0.1.0"
+dependencies = [
+    "typer>=0.9.0",
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+scrappy = "scrappy.main:app"
